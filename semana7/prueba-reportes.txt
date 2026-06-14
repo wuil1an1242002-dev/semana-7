@@ -1,0 +1,5 @@
+Cuando se envía un reporte mediante POST a http://localhost:3000/reportes, el servidor lo guarda en un array en memoria llamado "reportes".
+
+Luego, al hacer una petición GET a la misma ruta, el servidor devuelve todos los reportes almacenados hasta ese momento en formato JSON.
+
+Esto permite verificar que los datos enviados se están registrando correctamente y que pueden consultarse posteriormente mientras el servidor esté activo.
